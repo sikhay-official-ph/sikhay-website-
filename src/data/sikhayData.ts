@@ -67,8 +67,8 @@ export const INSTITUTIONAL_DISCLAIMER =
 export const KKK_FOOTNOTE =
   "A Note on the Three Pillars: Kaalaman, Kalikhaan, at Kaisahan deliberately echoes the historic KKK—reimagining the Filipino struggle for liberation not on the battlefield, but at the loom and in the classroom, where accessible education becomes our modern path to freedom.";
 
-export const HERO_IMAGE = "/src/assets/images/sikhay_hero_loom_1798641128834.jpg";
-export const STORY_IMAGE = "/src/assets/images/sikhay_story_hands_1798641131104.jpg";
+export const HERO_IMAGE = "./hero.jpg";
+export const STORY_IMAGE = "./weaver.jpg";
 
 export const MARQUEE_WORDS = [
   "SIKHAY",
@@ -136,7 +136,7 @@ export const PILLARS: PillarItem[] = [
       "Scientific Research and Knowledge Development",
     ],
     weaveNote: "Inspired by the measured symmetry of the Ilocano Inabel loom.",
-    image: "/src/assets/images/sikhay_pillar_knowledge_1798641130890.jpg",
+    image: "./pillar-knowledge.jpg",
     imageAlt:
       "Open botanical sketchbook, antique brass magnifying lens, and wooden fountain pen on a dark narra wood desk",
     caption: "Fig. 02 — Archival study and quiet inquiry.",
@@ -187,7 +187,7 @@ export const PILLARS: PillarItem[] = [
       },
     ],
     weaveNote: "Guided by the vivid diamond geometry of Yakan bunga sama textiles.",
-    image: "/src/assets/images/sikhay_pillar_creativity_1798641131324.jpg",
+    image: "./pillar-creativity.jpg",
     imageAlt:
       "Handwoven Filipino textiles in deep crimson, terracotta rust, antique gold, and raw abaca cream draped across a stone plinth",
     caption: "Fig. 03 — Woven heritage in crimson, ochre, and abaca.",
@@ -215,7 +215,7 @@ export const PILLARS: PillarItem[] = [
       "Community Development and Social Empowerment",
     ],
     weaveNote: "Echoing the interconnected strands and shared purpose of T'nalak.",
-    image: "/src/assets/images/sikhay_pillar_humanity_1798641131910.jpg",
+    image: "./pillar-humanity.jpg",
     imageAlt:
       "Hands sharing an open journal beside woven abaca baskets and ceramic teacups on a sunlit heritage wooden table",
     caption: "Fig. 04 — Dialogue, stewardship, and shared growth.",
