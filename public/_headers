@@ -1,0 +1,10 @@
+/*
+  Production HTTP security headers for static hosts (Netlify, Cloudflare Pages, etc.).
+  Note: X-Frame-Options is intentionally omitted so embedded previews remain functional;
+  configure frame-ancestors on your final production host if you want to restrict framing.
+*/
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains

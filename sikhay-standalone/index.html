@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta
+    name="description"
+    content="SIKHAY is a Filipino educational and community initiative nurturing curiosity, cultivating talents, and empowering individuals through knowledge, creativity, and humanity."
+  />
+  <title>SIKHAY — Woven in Perseverance, Rooted in Heritage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+
+  <!-- STICKY GLASSMORPHISM NAVBAR -->
+  <header class="site-header" id="siteHeader">
+    <a href="#top" class="brand" aria-label="SIKHAY Home">
+      SIKHAY<span class="brand-dot">.</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#pillars">Heritage</a>
+      <a href="#initiatives">Initiatives</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="btn-join" data-open-join>Join Us</button>
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav aria-label="Mobile navigation">
+      <a href="#about"><span>About</span><small>01</small></a>
+      <a href="#pillars"><span>Heritage</span><small>02</small></a>
+      <a href="#initiatives"><span>Initiatives</span><small>03</small></a>
+      <a href="news.html"><span>News</span><small>04</small></a>
+      <a href="#contact"><span>Contact</span><small>05</small></a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <button type="button" class="btn-primary full" data-open-join>Join Us</button>
+      <p>SIKHAY · When Curiosity Meets Purpose</p>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- FULL-BLEED EDITORIAL HERO -->
+    <section class="hero">
+      <div class="hero-media" data-parallax="0.22" aria-hidden="true">
+        <div class="hero-atmospheric-canvas"></div>
+      </div>
+
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <!-- Subtle Yakan (bunga sama) SVG Lattice Overlay -->
+      <svg class="weave-overlay" aria-hidden="true" width="100%" height="100%">
+        <defs>
+          <pattern id="yakan-hero" width="88" height="88" patternUnits="userSpaceOnUse">
+            <path d="M44 4 L84 44 L44 84 L4 44 Z" fill="none" stroke="#D4B474" stroke-width="0.9" />
+            <path d="M44 18 L70 44 L44 70 L18 44 Z" fill="none" stroke="#D4B474" stroke-width="0.7" />
+            <path d="M44 34 L54 44 L44 54 L34 44 Z" fill="#8B1E24" fill-opacity="0.4" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#yakan-hero)" />
+      </svg>
+
+      <div class="hero-frame" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow light">
+          <span>SIKHAY</span>
+          <svg class="diamond-glyph" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5L14.5 8L8 14.5L1.5 8L8 1.5Z" stroke="currentColor" stroke-width="1.2" fill="none"/><path d="M8 5L11 8L8 11L5 8L8 5Z" fill="currentColor"/></svg>
+          <span>Pamana at Gawa</span>
+        </p>
+
+        <h1>
+          Woven in Perseverance.<br />
+          <em>Rooted in Heritage.</em>
+        </h1>
+
+        <div class="ornament-rule light" aria-hidden="true">
+          <span></span>
+          <svg class="diamond-glyph" viewBox="0 0 16 16"><path d="M8 1.5L14.5 8L8 14.5L1.5 8L8 1.5Z" stroke="#D4B474" stroke-width="1.2" fill="none"/><path d="M8 5L11 8L8 11L5 8L8 5Z" fill="#A4382A"/></svg>
+          <span></span>
+        </div>
+
+        <p class="hero-subtitle">Isang tahanan ng kaalaman, paglikha, at pagkakaisa.</p>
+
+        <p class="hero-description">
+          A Filipino educational and community initiative dedicated to nurturing curiosity,
+          cultivating talents, and empowering individuals through knowledge, creativity,
+          and humanity.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#about" class="btn-primary">Discover SIKHAY</a>
+          <a href="#initiatives" class="thread-link light">Explore Initiatives →</a>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to our story">
+        <span>Scroll</span>
+        <span class="scroll-line"><i></i></span>
+      </a>
+    </section>
+
+    <!-- HORIZONTAL MARQUEE DIVIDER -->
+    <div class="marquee" aria-label="Filipino cultural heritage keywords">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>SIKHAY</span><i class="mg-diamond"></i>
+          <span>PAMANA</span><i class="mg-diamond"></i>
+          <span>SINING</span><i class="mg-diamond"></i>
+          <span>KULTURA</span><i class="mg-diamond"></i>
+          <span>INABEL</span><i class="mg-diamond"></i>
+          <span>HABLON</span><i class="mg-diamond"></i>
+          <span>T'NALAK</span><i class="mg-diamond"></i>
+          <span>YAKAN</span><i class="mg-diamond"></i>
+          <span>KAALAMAN</span><i class="mg-diamond"></i>
+          <span>KALIKHAAN</span><i class="mg-diamond"></i>
+          <span>KAISAHAN</span><i class="mg-diamond"></i>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>SIKHAY</span><i class="mg-diamond"></i>
+          <span>PAMANA</span><i class="mg-diamond"></i>
+          <span>SINING</span><i class="mg-diamond"></i>
+          <span>KULTURA</span><i class="mg-diamond"></i>
+          <span>INABEL</span><i class="mg-diamond"></i>
+          <span>HABLON</span><i class="mg-diamond"></i>
+          <span>T'NALAK</span><i class="mg-diamond"></i>
+          <span>YAKAN</span><i class="mg-diamond"></i>
+          <span>KAALAMAN</span><i class="mg-diamond"></i>
+          <span>KALIKHAAN</span><i class="mg-diamond"></i>
+          <span>KAISAHAN</span><i class="mg-diamond"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ALTERNATING STORY SECTION ("ANG AMING SIKHAY") -->
+    <section id="about" class="story-section">
+      <svg class="weave-overlay subtle-crimson" aria-hidden="true" width="100%" height="100%">
+        <defs>
+          <pattern id="yakan-story" width="88" height="88" patternUnits="userSpaceOnUse">
+            <path d="M44 4 L84 44 L44 84 L4 44 Z" fill="none" stroke="#8B1E24" stroke-width="0.9" />
+            <path d="M44 18 L70 44 L44 70 L18 44 Z" fill="none" stroke="#8B1E24" stroke-width="0.7" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#yakan-story)" />
+      </svg>
+
+      <div class="container story-grid">
+        <div class="story-copy reveal">
+          <p class="eyebrow">
+            <span>Ang Aming Sikhay</span>
+            <span class="dot-sep"></span>
+            <span>01</span>
+          </p>
+
+          <h2>Curiosity is where <em>possibility begins.</em></h2>
+
+          <p class="dropcap">
+            Named after the Filipino virtue of steady diligence and purposeful striving,
+            <em>sikhay</em> reflects our belief that lasting growth is woven thread by thread.
+            SIKHAY was envisioned as a quiet, dignified home where learning moves beyond
+            the classroom, creativity finds voice, and knowledge becomes an instrument of service.
+          </p>
+
+          <p class="muted">
+            Inspired by the geometric resilience of Ilocano Inabel, the vibrant unity of
+            Visayan Hablon, and the sacred visions of Mindanao’s T’nalak dreamweavers,
+            SIKHAY was born from a personal truth: that financial barriers should never
+            keep a curious mind from higher education. By introducing young students to
+            college life and academic paths, we weave together learners, educators, and
+            advocates around one shared conviction—that curiosity can inspire action, and
+            opportunity should reach every life.
+          </p>
+
+          <div class="story-pillars-strip">
+            <div>
+              <small>Kaalaman</small>
+              <strong>Knowledge</strong>
+            </div>
+            <div>
+              <small>Kalikhaan</small>
+              <strong>Creativity</strong>
+            </div>
+            <div>
+              <small>Kaisahan</small>
+              <strong>Humanity</strong>
+            </div>
+          </div>
+
+          <a href="#pillars" class="thread-link crimson">Explore our three pillars →</a>
+        </div>
+
+        <figure class="story-media reveal">
+          <div class="offset-frame" aria-hidden="true"></div>
+          <div class="curtain-box">
+            <div class="loom-art-panel" role="img" aria-label="Traditional Filipino woven textile motif inspired by Yakan and Inabel looms">
+              <svg viewBox="0 0 400 530" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="400" height="530" fill="#1E1412" />
+                <g opacity="0.28" stroke="#D4B474" stroke-width="1" fill="none">
+                  <path d="M200 40 L360 200 L200 360 L40 200 Z" />
+                  <path d="M200 90 L310 200 L200 310 L90 200 Z" />
+                  <path d="M200 140 L260 200 L200 260 L140 200 Z" fill="#8B1E24" fill-opacity="0.65" />
+                  <path d="M200 210 L360 370 L200 530 L40 370 Z" />
+                  <path d="M200 260 L310 370 L200 480 L90 370 Z" />
+                  <path d="M200 310 L260 370 L200 430 L140 370 Z" fill="#A4382A" fill-opacity="0.5" />
+                </g>
+                <g opacity="0.22" stroke="#F7F3EC" stroke-width="0.6">
+                  <line x1="0" y1="200" x2="400" y2="200" />
+                  <line x1="200" y1="0" x2="200" y2="530" />
+                  <line x1="0" y1="370" x2="400" y2="370" />
+                </g>
+                <text x="200" y="290" text-anchor="middle" fill="#D4B474" font-family="Cormorant Garamond, Georgia, serif" font-size="14" letter-spacing="6">SIKHAY</text>
+              </svg>
+            </div>
+          </div>
+          <figcaption>
+            <span>Fig. 01 — The discipline of handloom weaving mirrors our spirit of sikhay.</span>
+            <strong>I / IV</strong>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- INABEL SECTION DIVIDER -->
+    <div class="divider-band">
+      <div class="container inabel-divider" aria-hidden="true">
+        <span></span>
+        <svg viewBox="0 0 64 16" fill="none">
+          <path d="M2 8L10 2L18 8L10 14L2 8Z" stroke="#8B1E24" stroke-width="0.9" stroke-opacity="0.55" />
+          <path d="M24 8L32 1L40 8L32 15L24 8Z" stroke="#8B1E24" stroke-width="1" />
+          <path d="M29 8L32 5L35 8L32 11L29 8Z" fill="#8B1E24" />
+          <path d="M46 8L54 2L62 8L54 14L46 8Z" stroke="#8B1E24" stroke-width="0.9" stroke-opacity="0.55" />
+        </svg>
+        <span></span>
+      </div>
+    </div>
+
+    <!-- INTERACTIVE 3-COLUMN PILLARS SHOWCASE + KKK FOOTNOTE + BRANCHES -->
+    <section id="pillars" class="pillars-section">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="eyebrow">
+            <span>The Foundation of SIKHAY</span>
+            <span class="dot-sep"></span>
+            <span>02</span>
+          </p>
+          <h2>Three Pillars. <em>One Purpose.</em></h2>
+          <p class="muted">
+            Our guiding philosophy rests on three interconnected values—distinct
+            from our permanent branches—illuminating every endeavor across SIKHAY.
+          </p>
+        </div>
+
+        <div class="pillar-grid">
+          <button type="button" class="pillar-card reveal" data-pillar="knowledge">
+            <div class="pillar-bg pillar-bg-one" aria-hidden="true"></div>
+            <div class="pillar-scrim" aria-hidden="true"></div>
+            <div class="pillar-top"><span>01</span><span>I.</span></div>
+            <div class="pillar-body">
+              <h3>Kaalaman</h3>
+              <p class="pillar-filipino">Knowledge</p>
+              <p class="pillar-text">
+                The pursuit of truth through science, research, evidence-based inquiry,
+                and intellectual development.
+              </p>
+              <span class="pillar-link">Explore branch &amp; fields ↗</span>
+            </div>
+          </button>
+
+          <button type="button" class="pillar-card reveal" data-pillar="creativity">
+            <div class="pillar-bg pillar-bg-two" aria-hidden="true"></div>
+            <div class="pillar-scrim" aria-hidden="true"></div>
+            <div class="pillar-top"><span>02</span><span>II.</span></div>
+            <div class="pillar-body">
+              <h3>Kalikhaan</h3>
+              <p class="pillar-filipino">Creativity</p>
+              <p class="pillar-text">
+                The expression of identity, imagination, artistic craft, and
+                Filipino cultural heritage.
+              </p>
+              <span class="pillar-link">Explore branch &amp; fields ↗</span>
+            </div>
+          </button>
+
+          <button type="button" class="pillar-card reveal" data-pillar="humanity">
+            <div class="pillar-bg pillar-bg-three" aria-hidden="true"></div>
+            <div class="pillar-scrim" aria-hidden="true"></div>
+            <div class="pillar-top"><span>03</span><span>III.</span></div>
+            <div class="pillar-body">
+              <h3>Kaisahan</h3>
+              <p class="pillar-filipino">Humanity &amp; Unity</p>
+              <p class="pillar-text">
+                Compassion, coexistence, civic responsibility, and collective
+                solidarity (pakikipagkapwa).
+              </p>
+              <span class="pillar-link">Explore branch &amp; fields ↗</span>
+            </div>
+          </button>
+        </div>
+
+        <p class="kkk-footnote reveal">
+          A Note on the Three Pillars: Kaalaman, Kalikhaan, at Kaisahan deliberately
+          echoes the historic KKK—reimagining the Filipino struggle for liberation not on
+          the battlefield, but at the loom and in the classroom, where accessible education
+          becomes our modern path to freedom.
+        </p>
+
+        <!-- ORGANIZATIONAL HIERARCHY & THREE PERMANENT BRANCHES -->
+        <div class="branches-block reveal">
+          <div class="branches-head">
+            <p class="eyebrow">Organizational Structure · Branch → Field → Concentration</p>
+            <h3>Three Permanent <em>Branches</em></h3>
+            <p class="muted">
+              While our Three Pillars express the guiding philosophy of SIKHAY, our work is
+              organized into three permanent branches where learners explore Branch → Field → Concentration.
+            </p>
+          </div>
+
+          <div class="branch-rows">
+            <div class="branch-row">
+              <div class="branch-title-col">
+                <p class="branch-pillar-tag">Pillar: Kaalaman / Knowledge</p>
+                <h4>Branch 1 — Siyentipikong Pilipino</h4>
+                <button type="button" class="thread-link crimson" data-pillar="knowledge">View branch details ↗</button>
+              </div>
+              <div class="branch-body-col">
+                <p class="muted">
+                  Scientific inquiry, research literacy, and evidence-based learning.
+                </p>
+                <p class="branch-fields">
+                  Medical and Health Sciences · Biological and Natural Sciences · Behavioral Science and Neuroscience · Physical and Applied Sciences · Scientific Research and Knowledge Development
+                </p>
+              </div>
+            </div>
+
+            <div class="branch-row">
+              <div class="branch-title-col">
+                <p class="branch-pillar-tag">Pillar: Kalikhaan / Creativity</p>
+                <h4>Branch 2 — SIKHAY Tanglaw</h4>
+                <button type="button" class="thread-link crimson" data-pillar="creativity">View branch details ↗</button>
+              </div>
+              <div class="branch-body-col">
+                <p class="muted">
+                  Light, guidance, artistic expression, and cultural preservation.
+                </p>
+                <p class="branch-fields">
+                  Fine and Visual Arts · Literary and Language Arts · Performing Arts · Architecture and Spatial Design · Design and Creative Media · Cultural and Heritage Studies
+                </p>
+                <div class="tanglaw-concentrations">
+                  <div>
+                    <strong>Siphayo</strong>
+                    <p>Emotional and personal creative expression through poetry, reflective writing, and visual storytelling. <em>(Non-clinical creative concentration; does not provide therapy or clinical diagnosis.)</em></p>
+                  </div>
+                  <div>
+                    <strong>Marahuyo</strong>
+                    <p>Appreciation of Filipino beauty, landscapes, architecture, and cultural heritage.</p>
+                  </div>
+                  <div>
+                    <strong>Alpas</strong>
+                    <p>Hope, resilience, and creative empowerment—moving beyond limitations despite adversity.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="branch-row">
+              <div class="branch-title-col">
+                <p class="branch-pillar-tag">Pillar: Kaisahan / Humanity</p>
+                <h4>Branch 3 — SIKHAY M.U.N.A. — MUNdo NAtin</h4>
+                <p class="branch-note">Stylized wordplay on Mundo Natin (“Our World”).</p>
+                <button type="button" class="thread-link crimson" data-pillar="humanity">View branch details ↗</button>
+              </div>
+              <div class="branch-body-col">
+                <p class="muted">
+                  Humanitarian awareness, coexistence, compassion, solidarity, and civic leadership.
+                </p>
+                <p class="branch-fields">
+                  Humanities and Cultural Understanding · Social Sciences and Community Studies · Humanitarian and Community Service · Leadership, Civic Engagement, and Advocacy · Community Development and Social Empowerment
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INITIATIVES, PROGRAMS & NEWS -->
+    <section id="initiatives" class="initiatives-section">
+      <div class="container">
+        <div class="initiatives-head reveal">
+          <div>
+            <p class="eyebrow">
+              <span>Turning Purpose Into Action</span>
+              <span class="dot-sep"></span>
+              <span>03</span>
+            </p>
+            <h2>Programs &amp; <em>Dispatches</em></h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter initiatives">
+            <button type="button" role="tab" aria-selected="true" class="active" data-filter="all">All</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="programs">Programs</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="dispatches">News</button>
+          </div>
+        </div>
+
+        <div class="program-group" data-group="programs">
+          <p class="group-label">Flagship Programs · Cross-Branch Initiatives</p>
+          <div class="program-grid">
+            <article class="program-card reveal">
+              <div>
+                <div class="program-meta">
+                  <span>Pre-College Exploration</span>
+                  <span>01</span>
+                </div>
+                <h3>SIKAPP</h3>
+                <p class="program-sub">SIKHAY Academic Pathways Program</p>
+                <p class="program-motto">Discover. Develop. Apply. Contribute.</p>
+                <p class="muted">
+                  A supplementary, non-credit-bearing pre-college exploration program
+                  (designed primarily for Grades 10–12) guiding learners through
+                  I. Exploration (Grade 10 / Entry) → II. Development (Grade 11) →
+                  III. Integration (Grade 12) → IV. Alumni Continuity (Graduates returning as mentors).
+                </p>
+              </div>
+              <div class="program-foot">
+                <span>Cross-Branch · Grades 10–12</span>
+                <button type="button" class="thread-link crimson" data-open-join="SIKAPP — Academic Pathways Program">Inquire ↗</button>
+              </div>
+            </article>
+
+            <article class="program-card reveal">
+              <div>
+                <div class="program-meta">
+                  <span>Research &amp; Knowledge Translation</span>
+                  <span>02</span>
+                </div>
+                <h3>SIKAT</h3>
+                <p class="program-sub">Scientific Inquiry, Knowledge, Application, and Translation</p>
+                <p class="muted">
+                  Our research, inquiry, and knowledge-sharing initiative—turning questions
+                  into systematic investigation, real-world application, and accessible educational
+                  materials across science, culture, and community studies.
+                </p>
+              </div>
+              <div class="program-foot">
+                <span>Cross-Branch Initiative</span>
+                <button type="button" class="thread-link crimson" data-open-join="SIKAT — Research & Inquiry">Inquire ↗</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="dispatch-group" data-group="dispatches">
+          <p class="group-label">News &amp; Activities Archive</p>
+          <div class="dispatch-list">
+            <a href="news.html" class="dispatch-row reveal">
+              <span class="dispatch-index">01.</span>
+              <div>
+                <p class="dispatch-meta">Announcement · Open Record</p>
+                <h3>Introducing the SIKHAY digital home</h3>
+                <p class="muted">Explore our three pillars (Kaalaman, Kalikhaan, Kaisahan), permanent branches, and flagship programs.</p>
+              </div>
+              <span class="dispatch-arrow">Read more ↗</span>
+            </a>
+
+            <a href="news.html" class="dispatch-row reveal">
+              <span class="dispatch-index">02.</span>
+              <div>
+                <p class="dispatch-meta">News &amp; Activities · Forthcoming</p>
+                <h3>Stories, milestones, and community dispatches</h3>
+                <p class="muted">Verified announcements and completed activities will appear here as they are confirmed.</p>
+              </div>
+              <span class="dispatch-arrow">Read more ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FULL-WIDTH DARK QUOTE BAND -->
+    <section class="quote-band">
+      <svg class="weave-overlay subtle-gold" aria-hidden="true" width="100%" height="100%">
+        <defs>
+          <pattern id="yakan-quote" width="88" height="88" patternUnits="userSpaceOnUse">
+            <path d="M44 4 L84 44 L44 84 L4 44 Z" fill="none" stroke="#D4B474" stroke-width="0.9" />
+            <path d="M44 20 L68 44 L44 68 L20 44 Z" fill="none" stroke="#D4B474" stroke-width="0.6" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#yakan-quote)" />
+      </svg>
+
+      <div class="container quote-inner reveal">
+        <p class="eyebrow light">
+          <span>The SIKHAY Commitment</span>
+        </p>
+        <blockquote>
+          Knowledge gives us <em>direction.</em><br />
+          Creativity gives us <em>expression.</em><br />
+          Humanity gives us <em>purpose.</em>
+        </blockquote>
+        <p class="quote-sub">
+          Because learning becomes more meaningful when it creates opportunities for others.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT & INVITATION -->
+    <section class="invitation-section">
+      <div class="container invite-inner reveal">
+        <p class="eyebrow">Be Part of the Journey</p>
+        <h2>There is room for <em>every curious mind.</em></h2>
+        <p class="muted">
+          Whether you are a learner, educator, researcher, artist, or community advocate,
+          there is a place for you to contribute to the SIKHAY vision. For general inquiries,
+          school collaborations, and partnerships, write to us at
+          <a href="mailto:sikhay.official.ph@gmail.com" class="inline-email-link">sikhay.official.ph@gmail.com</a>.
+        </p>
+        <button type="button" class="btn-primary" data-open-join>Connect with SIKHAY ↗</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- INTERACTIVE FOOTER -->
+  <footer id="contact" class="site-footer">
+    <!-- T'nalak / Yakan Top Geometric SVG Border -->
+    <div class="footer-trim" aria-hidden="true">
+      <svg width="100%" height="18" preserveAspectRatio="none">
+        <defs>
+          <pattern id="tnalak-border" width="64" height="18" patternUnits="userSpaceOnUse">
+            <line x1="0" y1="1" x2="64" y2="1" stroke="#B8924A" stroke-width="1" stroke-opacity="0.5" />
+            <path d="M0 16 L16 4 L32 16 L48 4 L64 16" fill="none" stroke="#B8924A" stroke-width="0.9" stroke-opacity="0.45" />
+            <path d="M16 9 L20 13 L16 17 L12 13 Z" fill="#8B1E24" />
+            <path d="M48 9 L52 13 L48 17 L44 13 Z" fill="#B8924A" fill-opacity="0.55" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="18" fill="url(#tnalak-border)" />
+      </svg>
+    </div>
+
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand light">SIKHAY<span class="brand-dot">.</span></a>
+        <p class="footer-tagline">When Curiosity Meets Purpose.</p>
+        <p class="footer-desc">
+          A Filipino educational and community initiative nurturing knowledge,
+          creativity, and humanity across the archipelago.
+        </p>
+        <p class="footer-email">
+          <a href="mailto:sikhay.official.ph@gmail.com" class="thread-link light">sikhay.official.ph@gmail.com</a>
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="#about" class="thread-link light">About</a>
+        <a href="#pillars" class="thread-link light">Heritage</a>
+        <a href="#initiatives" class="thread-link light">Initiatives</a>
+        <a href="news.html" class="thread-link light">News</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Branches</h4>
+        <button type="button" class="thread-link light" data-pillar="knowledge">Siyentipikong Pilipino</button>
+        <button type="button" class="thread-link light" data-pillar="creativity">SIKHAY Tanglaw</button>
+        <button type="button" class="thread-link light" data-pillar="humanity">SIKHAY M.U.N.A.</button>
+      </div>
+
+      <div class="footer-col">
+        <h4>Dispatches</h4>
+        <p class="footer-desc">Receive quiet updates on new programs and community milestones.</p>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <input type="text" id="newsletterHp" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <input
+            type="email"
+            id="newsletterEmail"
+            maxlength="254"
+            placeholder="Your email address"
+            aria-label="Email address"
+            required
+          />
+          <button type="submit">Subscribe →</button>
+        </form>
+        <p class="form-feedback" id="newsletterFeedback" role="status"></p>
+      </div>
+    </div>
+
+    <div class="container footer-disclaimer">
+      <p>
+        SIKHAY and SIKAPP are supplementary, non-credit-bearing educational initiatives.
+        We are not a college or university and do not award academic credits, degrees,
+        or professional licenses.
+      </p>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 SIKHAY. Rooted in Filipino identity. Inspired by possibility.</p>
+      <div class="social-links">
+        <a href="mailto:sikhay.official.ph@gmail.com">Email</a>
+        <a href="#contact" data-open-join="Undecided / Exploring All">Join Us</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL FOR BRANCHES & JOIN US -->
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close dialog">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

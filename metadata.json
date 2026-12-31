@@ -1,0 +1,6 @@
+{
+  "name": "SIKHAY — Filipino Heritage & Community Initiative",
+  "description": "A modern, editorial-style Filipino heritage website for SIKHAY, nurturing curiosity, cultivating talents, and empowering individuals through knowledge, creativity, and humanity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
