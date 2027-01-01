@@ -115,6 +115,12 @@ function pillarIdToBranchId(pillarId: string): BranchId | undefined {
   return undefined;
 }
 
+const ONLINE_ACCESS_OPTIONS = [
+  "Yes — Stable internet & device for live Zoom sessions",
+  "Limited — Mobile data / intermittent connection",
+  "Offline / Asynchronous study guides preferred",
+] as const;
+
 function JoinForm({
   preselect,
   preselectConcentration,
@@ -127,6 +133,7 @@ function JoinForm({
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
   const [gradeOrRole, setGradeOrRole] = useState<string>(GRADE_OR_ROLE_OPTIONS[0]);
+  const [onlineAccess, setOnlineAccess] = useState<string>(ONLINE_ACCESS_OPTIONS[0]);
   const [socialLink, setSocialLink] = useState("");
   const [interest, setInterest] = useState<string>(() =>
     resolveInterestDefault(preselect)
@@ -165,6 +172,11 @@ function JoinForm({
       GRADE_OR_ROLE_OPTIONS,
       GRADE_OR_ROLE_OPTIONS[0]
     );
+    const safeOnlineAccess = pickAllowedOption(
+      onlineAccess,
+      ONLINE_ACCESS_OPTIONS,
+      ONLINE_ACCESS_OPTIONS[0]
+    );
     const safeInterest = pickAllowedOption(
       interest,
       INTEREST_OPTIONS,
@@ -201,14 +213,14 @@ function JoinForm({
     setError("");
     setSubmitting(true);
 
-    const combinedInterest = `${safeInterest} | Initial Concentration: ${initialConcentration}`;
-
     const payload = {
       fullName: sanitizeForSheet(cleanedName),
       email: sanitizeForSheet(cleanedEmail),
       gradeOrRole: sanitizeForSheet(safeGradeOrRole),
+      onlineAccess: sanitizeForSheet(safeOnlineAccess),
       socialLink: sanitizeForSheet(normalizedSocial),
-      interest: sanitizeForSheet(combinedInterest),
+      interest: sanitizeForSheet(safeInterest),
+      concentration: sanitizeForSheet(initialConcentration),
       message: sanitizeForSheet(cleanedMessage),
     };
 
@@ -343,6 +355,10 @@ function JoinForm({
             placeholder="you@example.org"
             className="mt-2 w-full border-0 border-b border-[#C8BEB2] bg-transparent py-2.5 text-[15px] text-[#161210] placeholder:text-[#5C5249]/50 focus:border-[#8B1E24] focus:outline-none"
           />
+          <p className="mt-1.5 text-[12px] leading-snug text-[#5C5249]/85">
+            Please enter a personal @gmail.com address so you can access our
+            SIKHAY Google Classroom smoothly.
+          </p>
         </div>
 
         <div>
@@ -360,6 +376,28 @@ function JoinForm({
             className="mt-2 w-full cursor-pointer border-0 border-b border-[#C8BEB2] bg-transparent py-2.5 text-[15px] text-[#161210] focus:border-[#8B1E24] focus:outline-none"
           >
             {GRADE_OR_ROLE_OPTIONS.map((option) => (
+              <option key={option} value={option}>
+                {option}
+              </option>
+            ))}
+          </select>
+        </div>
+
+        <div>
+          <label
+            htmlFor="join-online-access"
+            className="block text-[11px] font-medium uppercase tracking-[0.16em] text-[#5C5249]"
+          >
+            Online Session Access
+          </label>
+          <select
+            id="join-online-access"
+            name="onlineAccess"
+            value={onlineAccess}
+            onChange={(e) => setOnlineAccess(e.target.value)}
+            className="mt-2 w-full cursor-pointer border-0 border-b border-[#C8BEB2] bg-transparent py-2.5 text-[15px] text-[#161210] focus:border-[#8B1E24] focus:outline-none"
+          >
+            {ONLINE_ACCESS_OPTIONS.map((option) => (
               <option key={option} value={option}>
                 {option}
               </option>
