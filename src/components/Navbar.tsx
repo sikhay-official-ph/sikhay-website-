@@ -102,13 +102,23 @@ export function Navbar({
             setMobileOpen(false);
             onNavigateHome("top");
           }}
-          className={`shrink-0 cursor-pointer whitespace-nowrap font-serif text-[23px] font-medium tracking-[0.28em] transition-colors duration-300 ${
+          className={`inline-flex shrink-0 cursor-pointer items-center gap-2.5 whitespace-nowrap font-serif text-[23px] font-medium tracking-[0.28em] transition-colors duration-300 ${
             isLightHeader ? "text-[#161210]" : "text-[#F7F3EC]"
           }`}
         >
-          SIKHAY
-          <span className={isLightHeader ? "text-[#8B1E24]" : "text-[#D4B474]"}>
-            .
+          <img
+            src="./sikhay-logo.png"
+            alt="SIKHAY emblem"
+            onError={(e) => {
+              e.currentTarget.style.display = "none";
+            }}
+            className="h-8 w-8 shrink-0 rounded-full object-contain"
+          />
+          <span>
+            SIKHAY
+            <span className={isLightHeader ? "text-[#8B1E24]" : "text-[#D4B474]"}>
+              .
+            </span>
           </span>
         </button>
 
