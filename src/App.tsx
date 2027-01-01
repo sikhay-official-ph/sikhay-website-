@@ -189,8 +189,7 @@ export default function App() {
             ) : (
               <img
                 src={HERO_IMAGE}
-                alt="Quiet ancestral Filipino weaving room with crimson, gold, and abaca handloom threads in warm window light"
-                referrerPolicy="no-referrer"
+                alt="Atmospheric woven-tapestry geometric background inspired by T'nalak and Cordillera patterns in deep navy, espresso, terracotta, and antique gold"
                 onError={() => setHeroImgFailed(true)}
                 className="h-full w-full object-cover object-center"
               />
@@ -200,7 +199,7 @@ export default function App() {
           {/* Measured Espresso & Crimson Contrast Scrim */}
           <div
             aria-hidden="true"
-            className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(22,18,16,0.58)_0%,rgba(22,18,16,0.78)_62%,rgba(22,18,16,0.92)_100%)]"
+            className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(22,18,16,0.42)_0%,rgba(22,18,16,0.52)_58%,rgba(22,18,16,0.72)_100%)]"
           />
           <div
             aria-hidden="true"
@@ -413,7 +412,7 @@ export default function App() {
                     <div className="aspect-[3/4] w-full overflow-hidden lg:h-[600px] lg:aspect-auto">
                       <CurtainImage
                         src={STORY_IMAGE}
-                        alt="Filipino weaver hands guiding a wooden shuttle across a handloom with crimson, gold, and abaca diamond threads"
+                        alt="Editorial illustration of a traditional Philippine wooden handloom weaving Inabel and Hablon geometric patterns in terracotta, antique gold, and deep navy on warm cream"
                         parallaxOffset={storyParallax}
                         fallbackTitle="Woven by patient hands"
                         className="h-full w-full"
@@ -783,9 +782,19 @@ export default function App() {
 
         {/* 6. FULL-WIDTH DARK QUOTE BAND */}
         <section className="dark-surface relative overflow-hidden bg-[#161210] py-28 text-[#F7F3EC] md:py-36">
+          <img
+            src={HERO_IMAGE}
+            alt=""
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center opacity-40"
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(22,18,16,0.58)_0%,rgba(22,18,16,0.86)_75%,rgba(22,18,16,0.95)_100%)]"
+          />
           <YakanLatticeOverlay
             idSuffix="quote-dark"
-            opacity={0.045}
+            opacity={0.04}
             strokeColor="#D4B474"
             className="absolute inset-0"
           />
@@ -864,9 +873,19 @@ export default function App() {
             <div className="lg:col-span-4">
               <a
                 href="#top"
-                className="font-serif text-3xl font-medium tracking-[0.28em] text-[#F7F3EC]"
+                className="inline-flex items-center gap-3 font-serif text-3xl font-medium tracking-[0.28em] text-[#F7F3EC]"
               >
-                SIKHAY<span className="text-[#D4B474]">.</span>
+                <img
+                  src="./sikhay-logo.png"
+                  alt="SIKHAY emblem"
+                  onError={(e) => {
+                    e.currentTarget.style.display = "none";
+                  }}
+                  className="h-9 w-9 shrink-0 rounded-full object-contain"
+                />
+                <span>
+                  SIKHAY<span className="text-[#D4B474]">.</span>
+                </span>
               </a>
               <p className="mt-2 font-serif text-base italic text-[#D4B474]">
                 When Curiosity Meets Purpose.
