@@ -99,6 +99,8 @@ export const GRADE_OR_ROLE_OPTIONS = [
   "Other Secondary Learner",
   "College Student / Mentor",
   "Educator / Partner",
+    "Executive Officer / Core Team",
+
 ] as const;
 
 export const INTEREST_OPTIONS = [
